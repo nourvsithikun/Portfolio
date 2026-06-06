@@ -1,0 +1,9 @@
+@import "tailwindcss";
+/* Preline UI */
+/* stylelint-disable-next-line at-rule-no-unknown */
+/* @import "../node_modules/preline/dist/*.js"; */
+@import "../node_modules/preline/variants.css";
+/* Plugins */
+/* @import "@tailwindcss/forms"; */
+/* Preline Themes */
+@import "../node_modules/preline/css/themes/theme.css";
